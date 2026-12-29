@@ -1,0 +1,39 @@
+```gitignore
+# --- File di sistema macOS ---
+__MACOSX/
+._*
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# --- File compilati Java ---
+*.class
+*.log
+*.ctxt
+out/
+bin/
+build/
+target/
+
+# --- Configurazioni IntelliJ IDEA ---
+.idea/
+*.iml
+*.iws
+*.ipr
+*.eml
+
+# --- Configurazioni Eclipse ---
+.classpath
+.project
+.settings/
+*.userlibraries
+
+# --- File temporanei del progetto ---
+fileTemp.txt
+*.tmp
+*.bak
+*.swp
+
+# --- File di sistema Windows---
+Thumbs.db
+desktop.ini
